@@ -245,6 +245,7 @@ The following pages/features are not included in the current version:
 - [ ] **Categories:** Custom category creation and management.
 - [x] **Budget:** Monthly budgets, spending limits, and budget tracking.
 - [ ] **Account:** Dedicated account and profile management.
+- [ ] **Budget:** The remaining previous month budget addition with upcoming month's budget.
 
 These may be considered for future versions depending on my personal requirements.
 
