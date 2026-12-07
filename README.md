@@ -15,6 +15,7 @@ The application stores data locally in the browser using IndexedDB, so I can man
 
 ---
 
+
 ## Features
 
 - **Expense Management:** Add, edit, and delete daily expenses.
